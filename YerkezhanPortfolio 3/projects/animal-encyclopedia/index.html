@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Үш тілдегі жануарлар энциклопедиясы">
+  <title>Жануарлар әлемі | BioWorld</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="hero" id="home">
+    <nav class="nav container">
+      <a class="logo" href="#home"><span>✦</span> BIO<span class="logo-light">WORLD</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+      <div class="nav-right">
+        <div class="languages" aria-label="Choose language">
+          <button class="lang-btn active" data-lang="kk">ҚАЗ</button>
+          <button class="lang-btn" data-lang="ru">РУС</button>
+          <button class="lang-btn" data-lang="en">ENG</button>
+        </div>
+        <div class="nav-links" id="navLinks">
+          <a href="#animals" data-i18n="navAnimals">Жануарлар</a>
+          <a href="#facts" data-i18n="navFacts">Қызықты фактілер</a>
+          <a href="#question" data-i18n="navQuestion">Сұрақ қою</a>
+        </div>
+      </div>
+    </nav>
+    <div class="hero-content container">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="eyebrow">ТАБИҒАТТЫ ТАНЫ • ӘЛЕМДІ ЗЕРТТЕ</p>
+        <h1 data-i18n="heroTitle">Жануарлар<br><em>әлеміне</em> қош келдің!</h1>
+        <p class="hero-text" data-i18n="heroText">Жер шарын мекендейтін таңғажайып тіршілік иелерімен таныс. Олардың мекені, ерекшелігі және қызықты қасиеттері бір жерде.</p>
+        <a class="primary-btn" href="#animals"><span data-i18n="explore">Зерттеуді бастау</span> <span>→</span></a>
+      </div>
+      <div class="hero-art">
+        <div class="sun"></div>
+        <div class="hero-circle">
+          <img src="https://images.unsplash.com/photo-1549366021-9f761d450615?auto=format&fit=crop&w=900&q=85" alt="Elephant in the savanna">
+        </div>
+        <span class="floating-tag tag-one" data-i18n="tagNature">🌿 Табиғат</span>
+        <span class="floating-tag tag-two" data-i18n="tagWorld">🐾 Әлем</span>
+      </div>
+    </div>
+    <div class="hero-bottom container"><span data-i18n="heroFoot">01 / ЖАНУАРЛАР ЭНЦИКЛОПЕДИЯСЫ</span><span data-i18n="scroll">ТӨМЕН ЖЫЛЖЫТУ ↓</span></div>
+  </header>
+
+  <main>
+    <section class="intro section container">
+      <div><p class="eyebrow" data-i18n="planet">БІЗДІҢ ПЛАНЕТА</p><h2 data-i18n="introTitle">Әр тіршілік иесінің<br><em>өз орны бар.</em></h2></div>
+      <p class="intro-text" data-i18n="introText">Жануарлар табиғат тепе-теңдігін сақтауға көмектеседі. Олар орманда, мұхитта, далада және шөлде өмір сүреді. Әрқайсысы қоршаған ортаға ерекше бейімделген.</p>
+    </section>
+
+    <section class="animals-section section" id="animals">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow" data-i18n="meet">ТАНЫСЫП ШЫҚ</p><h2 data-i18n="galleryTitle">Жануарлар <em>галереясы</em></h2></div><p data-i18n="gallerySub">Таңдаулы жануарлар туралы қысқаша мәлімет</p></div>
+        <div class="animal-grid">
+          <article class="animal-card"><img src="https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?auto=format&fit=crop&w=900&q=85" alt="Lion"><div class="card-content"><span class="animal-type" data-i18n="mammal">СҮТҚОРЕКТІ</span><h3 data-i18n="lion">Арыстан</h3><p data-i18n="lionText">Африка саванналарында тіршілік ететін жыртқыш аң.</p></div></article>
+          <article class="animal-card"><img src="https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?auto=format&fit=crop&w=900&q=85" alt="Panda"><div class="card-content"><span class="animal-type" data-i18n="mammal">СҮТҚОРЕКТІ</span><h3 data-i18n="panda">Панда</h3><p data-i18n="pandaText">Қытайдың таулы ормандарында өмір сүретін бамбукқоректі жануар.</p></div></article>
+          <article class="animal-card"><img src="https://images.unsplash.com/photo-1549366021-9f761d450615?auto=format&fit=crop&w=900&q=85" alt="Elephant"><div class="card-content"><span class="animal-type" data-i18n="mammal">СҮТҚОРЕКТІ</span><h3 data-i18n="elephant">Піл</h3><p data-i18n="elephantText">Ұзын тұмсығы мен үлкен құлақтарымен танымал алып жануар.</p></div></article>
+          <article class="animal-card"><img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=85" alt="Giraffe"><div class="card-content"><span class="animal-type" data-i18n="mammal">СҮТҚОРЕКТІ</span><h3 data-i18n="giraffe">Керік</h3><p data-i18n="giraffeText">Ұзын мойны арқылы биік ағаштардың жапырақтарымен қоректенеді.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="table-section section container">
+      <div class="section-heading"><div><p class="eyebrow" data-i18n="compare">САЛЫСТЫРУ</p><h2 data-i18n="tableTitle">Жануарлар <em>туралы мәлімет</em></h2></div><p data-i18n="tableSub">Түрі мен мекен ету ортасы</p></div>
+      <div class="table-wrap"><table><thead><tr><th data-i18n="thAnimal">Жануар</th><th data-i18n="thType">Түрі</th><th data-i18n="thHabitat">Мекен ету ортасы</th><th data-i18n="thFood">Қорегі</th></tr></thead>
+        <tbody>
+          <tr><td data-i18n="lion">Арыстан</td><td data-i18n="mammal">Сүтқоректі</td><td data-i18n="lionHabitat">Африка саваннасы</td><td data-i18n="meat">Ет</td></tr>
+          <tr><td data-i18n="panda">Панда</td><td data-i18n="mammal">Сүтқоректі</td><td data-i18n="pandaHabitat">Қытай ормандары</td><td data-i18n="bamboo">Бамбук</td></tr>
+          <tr><td data-i18n="elephant">Піл</td><td data-i18n="mammal">Сүтқоректі</td><td data-i18n="elephantHabitat">Африка, Азия</td><td data-i18n="plants">Өсімдіктер</td></tr>
+          <tr><td data-i18n="giraffe">Керік</td><td data-i18n="mammal">Сүтқоректі</td><td data-i18n="lionHabitat">Африка саваннасы</td><td data-i18n="leaves">Жапырақтар</td></tr>
+          <tr><td data-i18n="bear">Ақ аю</td><td data-i18n="mammal">Сүтқоректі</td><td data-i18n="arctic">Арктика</td><td data-i18n="fishSeal">Балық, итбалық</td></tr>
+        </tbody></table></div>
+    </section>
+
+    <section class="facts-section section" id="facts">
+      <div class="container facts-layout"><div><p class="eyebrow" data-i18n="learn">БІЛІМІҢДІ КЕҢЕЙТ</p><h2 data-i18n="factsTitle">Қызықты <em>фактілер</em></h2><p class="facts-lead" data-i18n="factsLead">Жануарлар әлемі біз ойлағаннан да ерекше!</p></div>
+        <ol class="fact-list">
+          <li><span>01</span><p data-i18n="fact1">Пілдер бір-бірімен дыбыс және дене қимылы арқылы байланыса алады.</p></li>
+          <li><span>02</span><p data-i18n="fact2">Керік — құрлықтағы ең ұзын жануар.</p></li>
+          <li><span>03</span><p data-i18n="fact3">Дельфиндер бір-бірін ерекше ысқырықтары арқылы ажыратады.</p></li>
+          <li><span>04</span><p data-i18n="fact4">Ақ аюлардың терісі қара түсті, ал жүні мөлдір болады.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="question-section section container" id="question">
+      <div class="question-info"><p class="eyebrow" data-i18n="contact">БІЗБЕН БАЙЛАНЫС</p><h2 data-i18n="questionTitle">Сұрағың бар ма?<br><em>Бізге жаз!</em></h2><p data-i18n="questionText">Жануарлар туралы білгің келетін сұрағыңды жібер. Біз оны қуана оқимыз.</p><div class="contact-note">✉️ &nbsp; biology@bioworld.kz</div></div>
+      <form class="question-form" id="questionForm">
+        <label for="name" data-i18n="nameLabel">Аты-жөнің</label><input id="name" name="name" type="text" data-i18n-placeholder="namePlaceholder" placeholder="Атыңды енгіз" required>
+        <label for="email" data-i18n="emailLabel">Электрондық пошта</label><input id="email" name="email" type="email" placeholder="example@mail.com" required>
+        <label for="message" data-i18n="messageLabel">Сұрағың немесе хабарламаң</label><textarea id="message" name="message" rows="4" data-i18n-placeholder="messagePlaceholder" placeholder="Сұрағыңды осында жаз..." required></textarea>
+        <button class="primary-btn submit-btn" type="submit"><span data-i18n="send">Жіберу</span><span>→</span></button><p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer><div class="container footer-inner"><a class="logo" href="#home">✦ BIO<span class="logo-light">WORLD</span></a><p data-i18n="footerText">© 2026 Жануарлар энциклопедиясы. Табиғатты бірге қорғайық.</p><a href="#home" data-i18n="backTop">Жоғары ↑</a></div></footer>
+</body>
+</html>
