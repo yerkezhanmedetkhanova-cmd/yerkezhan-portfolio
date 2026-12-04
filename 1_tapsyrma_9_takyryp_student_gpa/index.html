@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Студент бағасын есептеу</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <a class="brand" href="#">STUDENT<span>GPA</span></a>
+      <span class="top-label">ОҚУ ҮЛГЕРІМІН ЕСЕПТЕУ ҚҰРАЛЫ</span>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">БІЛІМ • НӘТИЖЕ • МАҚСАТ</p>
+        <h1>Өз үлгеріміңді<br><em>есептеп көр.</em></h1>
+        <p class="intro">Үш пән бойынша бағаларыңды енгіз. Жүйе орташа балды, GPA көрсеткішін және әріптік бағаңды автоматты түрде есептейді.</p>
+      </div>
+      <div class="hero-mark" aria-hidden="true"><span>GPA</span><b>4.0</b><small>YOUR PROGRESS</small></div>
+    </section>
+
+    <section class="calculator">
+      <div class="section-head">
+        <div><p class="eyebrow">01 / БАҒАЛАРДЫ ЕНГІЗУ</p><h2>Пәндер тізімі</h2></div>
+        <span class="counter">3 ПӘН</span>
+      </div>
+
+      <form id="gradeForm">
+        <div class="subject-grid">
+          <label class="subject-card">
+            <span class="subject-number">01</span>
+            <span class="subject-name">1-пән</span>
+            <input type="number" id="grade1" min="0" max="100" step="1" placeholder="0–100" required>
+            <small>Балл (100-ден)</small>
+          </label>
+          <label class="subject-card">
+            <span class="subject-number">02</span>
+            <span class="subject-name">2-пән</span>
+            <input type="number" id="grade2" min="0" max="100" step="1" placeholder="0–100" required>
+            <small>Балл (100-ден)</small>
+          </label>
+          <label class="subject-card">
+            <span class="subject-number">03</span>
+            <span class="subject-name">3-пән</span>
+            <input type="number" id="grade3" min="0" max="100" step="1" placeholder="0–100" required>
+            <small>Балл (100-ден)</small>
+          </label>
+        </div>
+        <p class="error" id="errorMessage" role="alert"></p>
+        <div class="actions">
+          <button class="calculate-btn" type="submit">Нәтижені есептеу <span>↗</span></button>
+          <button class="reset-btn" type="reset">Тазарту</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="results" id="results" aria-live="polite">
+      <div class="section-head">
+        <div><p class="eyebrow">02 / ЕСЕП НӘТИЖЕСІ</p><h2>Сенің көрсеткіштерің</h2></div>
+        <span class="result-status" id="resultStatus">ӘЗІРГЕ ЕСЕПТЕЛМЕДІ</span>
+      </div>
+      <div class="result-grid">
+        <article class="result-card featured">
+          <span>Орташа балл</span>
+          <strong id="averageResult">—</strong>
+          <small>100 балдық жүйе</small>
+        </article>
+        <article class="result-card">
+          <span>GPA көрсеткіші</span>
+          <strong id="gpaResult">—</strong>
+          <small>4.0 шкаласы</small>
+        </article>
+        <article class="result-card">
+          <span>Әріптік баға</span>
+          <strong id="letterResult">—</strong>
+          <small id="gradeDescription">Бағаң осында шығады</small>
+        </article>
+      </div>
+      <p class="result-message" id="resultMessage">Бағаларыңды енгізіп, «Нәтижені есептеу» батырмасын бас.</p>
+    </section>
+
+    <section class="scale-section">
+      <div class="section-head">
+        <div><p class="eyebrow">03 / БАҒАЛАУ ЖҮЙЕСІ</p><h2>Баға шкаласы</h2></div>
+      </div>
+      <div class="scale-table-wrap">
+        <table>
+          <thead><tr><th>Балл</th><th>Әріптік баға</th><th>GPA</th><th>Дәстүрлі баға</th></tr></thead>
+          <tbody>
+            <tr><td>95–100</td><td><b>A</b></td><td>4.0</td><td>Өте жақсы</td></tr>
+            <tr><td>90–94</td><td><b>A−</b></td><td>3.67</td><td>Өте жақсы</td></tr>
+            <tr><td>85–89</td><td><b>B+</b></td><td>3.33</td><td>Жақсы</td></tr>
+            <tr><td>80–84</td><td><b>B</b></td><td>3.0</td><td>Жақсы</td></tr>
+            <tr><td>75–79</td><td><b>B−</b></td><td>2.67</td><td>Жақсы</td></tr>
+            <tr><td>70–74</td><td><b>C+</b></td><td>2.33</td><td>Қанағаттанарлық</td></tr>
+            <tr><td>65–69</td><td><b>C</b></td><td>2.0</td><td>Қанағаттанарлық</td></tr>
+            <tr><td>60–64</td><td><b>C−</b></td><td>1.67</td><td>Қанағаттанарлық</td></tr>
+            <tr><td>55–59</td><td><b>D+</b></td><td>1.33</td><td>Қанағаттанарлық</td></tr>
+            <tr><td>50–54</td><td><b>D</b></td><td>1.0</td><td>Қанағаттанарлық</td></tr>
+            <tr><td>0–49</td><td><b>F</b></td><td>0</td><td>Қанағаттанарлықсыз</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Ескерту: бұл жобада есептеу үшін үлгілік 100 балдық GPA шкаласы қолданылды. Университеттің ресми бағалау ережесі өзгеше болуы мүмкін.</p>
+    </section>
+
+    <footer><span class="brand">STUDENT<span>GPA</span></span><p>Студент бағасын есептеу • HTML + CSS + JavaScript</p></footer>
+  </main>
+</body>
+</html>
